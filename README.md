@@ -1,4 +1,6 @@
-# Introduction to Git and GitHub
+# IBM CD0131EN: Git and GitHub Basics
+
+Introduction to Git and GitHub
 
 ## Simple Interest Calculator
 
